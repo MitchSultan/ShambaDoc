@@ -117,7 +117,7 @@ export default function Header() {
         role="dialog"
         aria-modal="true"
         aria-label="Mobile navigation"
-        className={`fixed inset-y-0 right-0 z-50 flex w-[82%] max-w-xs flex-col bg-forest px-6 py-6 text-parchment shadow-xl transition-transform duration-300 ease-out sm:hidden ${
+        className={`fixed inset-y-0 right-0 z-50 flex w-[82%] max-w-xs flex-col bg-black px-6 py-6 text-white shadow-xl transition-transform duration-300 ease-out sm:hidden ${
           menuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
