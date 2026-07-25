@@ -11,13 +11,14 @@ import Link from "next/link";
  */
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden  bg-white text-black">
-      <div className="mx-auto max-w-6xl px-6 py-14 sm:py-20 lg:px-8">
+    <section className="relative overflow-hidden  bg-[url(/images/hero.gif)] bg-center bg-no-repeat bg-cover text-white">
+      <div className='absolute h-full w-full z-10 bg-black/20'></div>
+      <div className="mx-auto z-50 max-w-6xl px-6 py-14 sm:py-20 lg:px-8">
         {/* Report header strip */}
         <div className="mb-10 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-xs uppercase tracking-widest text-parchment/60">
-          <span>Report No. 0417</span>
+          <span>Get Diagnosis</span>
           <span aria-hidden="true">·</span>
-          <span>Nairobi Field Station</span>
+          <span>Based in Nairobi</span>
           <span aria-hidden="true">·</span>
           <span>KEPHIS-Trained Diagnostics</span>
         </div>
@@ -59,7 +60,8 @@ export default function Hero() {
 
           {/* Signature element: annotated leaf specimen card */}
           <div className="relative mx-auto w-full max-w-sm">
-            <SpecimenCard />
+            {/* <SpecimenCard /> */}
+            
           </div>
         </div>
       </div>

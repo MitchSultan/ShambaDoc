@@ -4,6 +4,7 @@ const TEASERS = [
   {
     tag: "Diagnostic Hub",
     tagColor: "text-amber",
+    url:"/images/fruit.jpeg",
     title: "Send a photo, get a real answer.",
     body: "Upload images of an affected crop and receive advisory feedback grounded in laboratory diagnostic method — the same approach used in KEPHIS field inspections.",
     href: "/diagnostic-hub",
@@ -12,6 +13,8 @@ const TEASERS = [
   {
     tag: "Knowledge Base",
     tagColor: "text-teal",
+    
+    url:"/images/seed.jpeg",
     title: "Guides for the problems costing you money.",
     body: "Organized by crop — maize, avocado, tomato — and by issue: pests, disease, soil health. Written to solve one problem at a time, fast.",
     href: "/blog",
@@ -20,6 +23,8 @@ const TEASERS = [
   {
     tag: "Credentials",
     tagColor: "text-rust",
+    
+    url:"/images/beans.jpeg",
     title: "Who's behind the diagnosis.",
     body: "KEPHIS background, certifications, and hands-on experience in molecular and mycology laboratory diagnostics — so you know the advice is grounded in real training.",
     href: "/credentials",
@@ -38,6 +43,9 @@ export default function SectionTeasers() {
                 className={`font-mono text-xs font-medium uppercase tracking-widest ${t.tagColor}`}
               >
                 {t.tag}
+              </span>
+              <span className="">
+                <img src={t.url}  className="w-full h-64" />
               </span>
               <h3 className="mt-3 font-display text-xl font-bold text-ink">
                 {t.title}

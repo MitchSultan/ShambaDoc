@@ -111,7 +111,7 @@ export default function DiagnosticHubPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#14120F] text-[#F0EBE0]">
+    <main className="min-h-screen ">
       <div className="max-w-5xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-[1.3fr_1fr] gap-12">
         {/* Intake form */}
         <div>
@@ -121,7 +121,7 @@ export default function DiagnosticHubPage() {
           <h1 className="text-3xl md:text-4xl font-semibold leading-tight mb-3">
             Open a diagnostic case.
           </h1>
-          <p className="text-[#B8B2A4] mb-10 max-w-md">
+          <p className="text-[#000000] mb-10 max-w-md">
             Send photos and details of the affected crop. You'll get
             advisory feedback grounded in the same method used in KEPHIS
             field inspections — not a guess from a single image.
@@ -264,26 +264,26 @@ export default function DiagnosticHubPage() {
         </div>
 
         {/* Side panel: process + sample report + credibility for high-value farmers */}
-        <aside className="space-y-10">
+        <aside className="space-y-10 text-black">
           <div className="border border-[#3A362E] p-6">
             <p className="font-mono text-xs tracking-widest text-[#C98A3B] mb-4">
               WHAT HAPPENS NEXT
             </p>
-            <ol className="space-y-4 text-sm text-[#B8B2A4]">
+            <ol className="space-y-4 text-sm text-[#000000]">
               <li>
-                <span className="text-[#F0EBE0] font-medium">1. Case filed.</span>{" "}
+                <span className=" font-medium">1. Case filed.</span>{" "}
                 You get a case number immediately.
               </li>
               <li>
-                <span className="text-[#F0EBE0] font-medium">2. Review.</span>{" "}
+                <span className=" font-medium">2. Review.</span>{" "}
                 Photos and symptoms assessed against lab diagnostic method.
               </li>
               <li>
-                <span className="text-[#F0EBE0] font-medium">3. Advisory delivered.</span>{" "}
+                <span className=" font-medium">3. Advisory delivered.</span>{" "}
                 Feedback sent by WhatsApp or phone within your urgency window.
               </li>
               <li>
-                <span className="text-[#F0EBE0] font-medium">4. Follow-up.</span>{" "}
+                <span className="text-[#020202] font-medium">4. Follow-up.</span>{" "}
                 Lab referral or a farm visit if the case needs it.
               </li>
             </ol>
@@ -293,7 +293,7 @@ export default function DiagnosticHubPage() {
             <p className="font-mono text-xs tracking-widest text-[#C98A3B] mb-3">
               FOR LARGE-SCALE & EXPORT OPERATIONS
             </p>
-            <p className="text-sm text-[#B8B2A4] leading-relaxed mb-4">
+            <p className="text-sm text-[#000000] leading-relaxed mb-4">
               Managing pre-export MRL risk, a seed authenticity dispute, or
               an outbreak across multiple blocks? Flag it as priority above,
               or reach out directly for a paid consultation and farm visit.
@@ -310,7 +310,7 @@ export default function DiagnosticHubPage() {
             <p className="font-mono text-xs tracking-widest text-[#C98A3B] mb-3">
               SEE A SAMPLE REPORT
             </p>
-            <p className="text-sm text-[#B8B2A4] leading-relaxed mb-4">
+            <p className="text-sm text-[#000000] leading-relaxed mb-4">
               Not sure what you'll get back? See a real annotated diagnosis
               first.
             </p>
@@ -338,12 +338,12 @@ function Field({
     <>
     <Header/>
     <label className="block">
-      <span className="block text-xs font-mono tracking-wide text-[#8A8574] mb-2">
+      <span className="block text-xs font-mono tracking-wide  mb-2">
         {label}
       </span>
       {children}
     </label>
-    <Footer/>
+    {/* <Footer/> */}
     </>
   );
 }
